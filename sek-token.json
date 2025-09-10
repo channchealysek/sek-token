@@ -1,0 +1,10 @@
+{
+  "name": "Sek Coin",
+  "symbol": "SEK",
+  "description": "Sek Coin is a community-driven utility token created by Channchealy Sek for testing and learning on Solana.",
+  "image": "https://your.cdn.com/sek-logo.png",
+  "extensions": {
+    "website": "https://yourportfolio.com",
+    "twitter": "https://twitter.com/yourhandle"
+  }
+}
